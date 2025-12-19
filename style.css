@@ -2,6 +2,11 @@
     height: 15%; width: 18%;
 }
 
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
  .header{display: flex;
     justify-content: space-between;
     align-items: center;
@@ -377,4 +382,27 @@ article strong{
 .contact-form button:hover{
     background: #764ba2;
     transform: translateY(-5px);
+}
+.footer{
+    background: #1a252f;
+    color: white;
+    text-align: center;
+    padding: 4rem 5vw 3rem;
+    margin-top: 4rem;
+}
+.footer-content p{
+    margin: 0.8rem 0;
+    opacity: 0.9;
+    font-size: 1.1rem;
+}
+.heart{
+    color: #e74c3c;
+    font-size: 1.3rem;
+}
+.footer::before{
+    content: '';
+    display: block;
+    height: 1px;
+    background: rgba(255,255,255,0.1);
+    margin-bottom: 3rem;
 }
